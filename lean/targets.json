@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "c40112f95819f98fc9e58a820a96a67809a9b29c7878a15a6f9da8b0b68c97fb",
-      "source": {
-        "revision": "41396b42744c40ace30a325735f067d2879f979b",
-        "path": "README.md",
-        "sha256": "10126f9ab8a99969164ff73e49e6aecea18219a77c9b14fa4d7973ccaa4053f2",
-        "authors": [
-          "Seiichi Manyama"
-        ],
-        "locator": "Seiichi Manyama, OEIS A372700, revision forty-four, lines five and six, conjecture on repeated sign changes in the square totals.",
-        "prior_credit": "Seiichi Manyama proposed the conjecture in May 2024. Jamie Morken recorded the quadratic formula in 2026. Haobo Ma and Wenlin Zhang give the finite identities in Corollaries 3 and 4 and explicitly leave the sign question open."
-      },
       "reading": {
         "en": {
           "statement": "Does $S(n)$ change sign infinitely often? Equivalently, for every integer $N\\ge 0$, is there an integer $n>N$ such that\n\n$$S(n)S(n+1)<0\\,?$$",
@@ -35,7 +23,43 @@
           "title": "Manyama 关于莫比乌斯函数双重和无穷多次变号的猜想",
           "value": "猜想要求在任意大的边长之后仍能找到两种符号。即使已经有适用于所有边长的求和公式，仍须判断符号是否会无穷多次改变。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The sum starts at one on each axis and includes the diagonal. Taking N equal to zero permits side length one. The strict product inequality excludes a zero total. The row formula on line ten implies that all positive-index totals are odd.",
+        "correspondence": {
+          "conclusion": "Past every nonnegative integer bound there are two consecutive square totals of opposite signs.",
+          "correspondence": "The nested sums take the Möbius function of the product, counting ordered pairs. Since there are no zero totals, sign changes are precisely the neighboring pairs whose product is negative. Infinitely many changes means that their first indices have no finite upper bound.",
+          "definitions": "Both summation indices range over positive integers up to n, inclusively. Side lengths are positive integers. The lower bound N ranges over nonnegative integers. The totals are signed integers.",
+          "hypotheses": "Let $\\mu$ be the Möbius function. It equals zero on multiples of a prime square and equals $(-1)^r$ on products of $r$ distinct primes, with $\\mu(1)=1$. For every positive integer $n$, put\n\n$$S(n)=\\sum_{j=1}^n\\sum_{k=1}^n\\mu(jk).$$",
+          "reviewer": "site-review-a-VLdTPNaH0-9zE9wdlCFmkfbwvh0_55tNsYLmfdwzA",
+          "scope": "The sum starts at one on each axis and includes the diagonal. Taking N equal to zero permits side length one. The strict product inequality excludes a zero total. The row formula on line ten implies that all positive-index totals are odd.",
+          "source_statement": "Does $S(n)$ change sign infinitely often? Equivalently, for every integer $N\\ge 0$, is there an integer $n>N$ such that\n\n$$S(n)S(n+1)<0\\,?$$"
+        },
+        "dependencies": "The integer Möbius function, two finite sums, natural-number order and the sign of a product of integers.",
+        "domains": "Both summation indices range over positive integers up to n, inclusively. Side lengths are positive integers. The lower bound N ranges over nonnegative integers. The totals are signed integers.",
+        "evidence": {
+          "audit_sha256": "8083ec394b1d5091c6f39d85fa15ff07a72527eb7dceb172f21d1e42462bb77e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "179f21da0c7cc7688d51dcd510fdcce9ae270f2a19154464989d05c23a8c59a3"
+        },
+        "nonvacuity": "Side lengths one and two give totals one and minus one. The first sign change therefore occurs at n equal to one. A finite initial segment cannot settle the universal quantifier over N.",
+        "preparer": "site-publication-41396b42744c40ace30a325735f067d2879f979b",
+        "reviewer": "site-review-a-VLdTPNaH0-9zE9wdlCFmkfbwvh0_55tNsYLmfdwzA",
+        "source_sha256": "10126f9ab8a99969164ff73e49e6aecea18219a77c9b14fa4d7973ccaa4053f2",
+        "target_digest": "c40112f95819f98fc9e58a820a96a67809a9b29c7878a15a6f9da8b0b68c97fb"
+      },
+      "source": {
+        "authors": [
+          "Seiichi Manyama"
+        ],
+        "locator": "Seiichi Manyama, OEIS A372700, revision forty-four, lines five and six, conjecture on repeated sign changes in the square totals.",
+        "path": "README.md",
+        "prior_credit": "Seiichi Manyama proposed the conjecture in May 2024. Jamie Morken recorded the quadratic formula in 2026. Haobo Ma and Wenlin Zhang give the finite identities in Corollaries 3 and 4 and explicitly leave the sign question open.",
+        "revision": "41396b42744c40ace30a325735f067d2879f979b",
+        "sha256": "10126f9ab8a99969164ff73e49e6aecea18219a77c9b14fa4d7973ccaa4053f2"
+      },
+      "state": "ready",
+      "target_digest": "c40112f95819f98fc9e58a820a96a67809a9b29c7878a15a6f9da8b0b68c97fb"
     }
   }
 }
