@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-131727-FBE6-ManyamaDoubleMobiusSumSignChanges",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c40112f95819f98fc9e58a820a96a67809a9b29c7878a15a6f9da8b0b68c97fb",
+      "source": {
+        "revision": "41396b42744c40ace30a325735f067d2879f979b",
+        "path": "README.md",
+        "sha256": "10126f9ab8a99969164ff73e49e6aecea18219a77c9b14fa4d7973ccaa4053f2",
+        "authors": [
+          "Seiichi Manyama"
+        ],
+        "locator": "Seiichi Manyama, OEIS A372700, revision forty-four, lines five and six, conjecture on repeated sign changes in the square totals.",
+        "prior_credit": "Seiichi Manyama proposed the conjecture in May 2024. Jamie Morken recorded the quadratic formula in 2026. Haobo Ma and Wenlin Zhang give the finite identities in Corollaries 3 and 4 and explicitly leave the sign question open."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does $S(n)$ change sign infinitely often? Equivalently, for every integer $N\\ge 0$, is there an integer $n>N$ such that\n\n$$S(n)S(n+1)<0\\,?$$",
+          "title": "Manyama’s conjecture on infinitely many sign changes of a double Möbius sum",
+          "value": "The conjecture concerns both signs at arbitrarily large side lengths. A formula for the total at one size, even one valid for all sizes, does not by itself establish this pattern."
+        },
+        "zh": {
+          "statement": "数列 $S(n)$ 是否无穷多次变号？也就是说，对每个整数 $N\\ge 0$，是否都有整数 $n>N$ 使得\n\n$$S(n)S(n+1)<0\\,?$$",
+          "title": "Manyama 关于莫比乌斯函数双重和无穷多次变号的猜想",
+          "value": "猜想要求在任意大的边长之后仍能找到两种符号。即使已经有适用于所有边长的求和公式，仍须判断符号是否会无穷多次改变。"
+        }
+      }
+    }
+  }
 }
